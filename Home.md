@@ -45,4 +45,8 @@ Comienza a registrar productos y ventas.
 
 📧 Soporte
 ¿Necesitas ayuda o quieres sugerir mejoras?
-Escríbenos a través del [WhatsApp ](https://wa.me/584128799230)de soporte o abre un issue en el repositorio.
+Escríbenos a través del [WhatsApp ](https://wa.me/584128799230) de soporte o abre un issue en el repositorio.
+
+![](https://elmenudeyosef.com/MG_POS/Screenshot_5.png)
+![](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
+![](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
