@@ -50,6 +50,6 @@ Escríbenos a través del [WhatsApp ](https://wa.me/584128799230) de soporte o a
 
 ![📍 Panel Principal](https://elmenudeyosef.com/IMG_POS/Screenshot_5.png)
 
-![🛒 Gestión de Ventas](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
+![🛒 Gestión de Productos](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
 
-![🛒 Gestión de Productos](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
+![🛒 Gestión de ventas](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
