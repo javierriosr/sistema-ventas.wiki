@@ -20,12 +20,14 @@ Interfaz sencilla, fácil de usar y sin instalación compleja.
 📂 Visita el repositorio oficial:
 
 
-javierriosr/sistema-ventas
-
+[javierriosr/sistema-ventas](https://github.com/javierriosr/sistema-ventas.git)
 📥 Descargar Sistema
+
 Haz clic en el botón para descargar directamente el sistema:
 
 📥 Descargar Sistema
+
+[Windows  64 bit](https://elmenudeyosef.com/pos_ventas.exe)
 
 🖥️ Requisitos
 Sistema operativo: Windows 64 bit (recomendado)
