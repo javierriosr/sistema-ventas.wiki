@@ -19,9 +19,10 @@ Interfaz sencilla, fácil de usar y sin instalación compleja.
 🔗 Repositorio en GitHub
 📂 Visita el repositorio oficial:
 
+📥 Descargar Sistema
+
 
 [javierriosr/sistema-ventas](https://github.com/javierriosr/sistema-ventas.git)
-📥 Descargar Sistema
 
 Haz clic en el botón para descargar directamente el sistema:
 
@@ -47,6 +48,6 @@ Comienza a registrar productos y ventas.
 ¿Necesitas ayuda o quieres sugerir mejoras?
 Escríbenos a través del [WhatsApp ](https://wa.me/584128799230) de soporte o abre un issue en el repositorio.
 
-![](https://elmenudeyosef.com/MG_POS/Screenshot_5.png)
-![](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
-![](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
+![1](https://elmenudeyosef.com/MG_POS/Screenshot_5.png)
+![2](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
+![3](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
