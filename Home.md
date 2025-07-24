@@ -48,6 +48,6 @@ Comienza a registrar productos y ventas.
 ¿Necesitas ayuda o quieres sugerir mejoras?
 Escríbenos a través del [WhatsApp ](https://wa.me/584128799230) de soporte o abre un issue en el repositorio.
 
-![1](https://elmenudeyosef.com/MG_POS/Screenshot_5.png)
-![2](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
-![3](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
+![📍 Panel Principal](https://elmenudeyosef.com/IMG_POS/Screenshot_5.png)
+![🛒 Gestión de Productos](https://elmenudeyosef.com/MG_POS/Screenshot_2.png)
+![🛒 Gestión de Productos](https://elmenudeyosef.com/MG_POS/Screenshot_1.png)
