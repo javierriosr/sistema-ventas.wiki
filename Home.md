@@ -1,4 +1,5 @@
-💼 Sistema de Ventas e Inventarios
+## 💼 Sistema de Ventas e Inventarios
+
 Este sistema está diseñado para gestionar de forma eficiente tus ventas, productos e inventario.
 Ideal para pequeños negocios que necesitan una herramienta simple, funcional y lista para usar en entornos Windows.
 
